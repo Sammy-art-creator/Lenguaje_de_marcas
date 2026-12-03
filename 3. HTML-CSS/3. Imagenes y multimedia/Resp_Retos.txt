@@ -1,0 +1,4 @@
+Ejercicio 1:
+La diferencia entre <img src="img/ciudad.jpg" alt="Valencia"> y <img src="img/ciudad.jpg"> es que la que tiene "alt" dentro de la etiqueta "img" es una breve descripcion cd la imagen, en caso de falla se muestra el "alt".
+Ejercicio 2:
+------------

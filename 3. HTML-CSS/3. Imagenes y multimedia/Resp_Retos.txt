@@ -1,4 +1,8 @@
 Ejercicio 1:
-La diferencia entre <img src="img/ciudad.jpg" alt="Valencia"> y <img src="img/ciudad.jpg"> es que la que tiene "alt" dentro de la etiqueta "img" es una breve descripcion cd la imagen, en caso de falla se muestra el "alt".
+La diferencia entre <img src="img/ciudad.jpg" alt="Valencia"> y <img src="img/ciudad.jpg"> es que la que tiene "alt" dentro de la etiqueta "img" es una breve descripcion de la imagen, en caso de falla se muestra el contenido de "alt". Accesibidad y SEO.
 Ejercicio 2:
 ------------
+Ejercicio 3:
+<figure> indica que la imagen y su pie <figcaption> forman una unidad de contenido correspondiente a una imagen, manteniendo un codigo mas limpio y accesible.
+Ejercicio 4:
+

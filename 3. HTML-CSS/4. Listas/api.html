@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Lovers</title>
+  </head>
+  <body>
+    <header>
+      <h1>Task API - Documentacion</h1>
+      <p>
+        Esta API permite gestionar tareas mediante operaciones que facilitan
+        crear nuevas actividades, consultar las tareas existentes, actualizar su
+        descripción o estado y eliminarlas cuando ya no sean necesarias. De este
+        modo, los desarrolladores pueden integrar un sistema completo de
+        organización y seguimiento en sus aplicaciones.
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Endpoints disponibles</h2>
+        <ul>
+          <li><code>GET /tasks</code></li>
+          <li><code>GET /tasks/{id}</code></li>
+          <li><code>POST /tasks</code></li>
+          <li><code>PUT /tasks/{id}</code></li>
+          <li><code>DELETE /tasks/{id}</code></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Pasos para realizar una petición</h2>
+        <ol>
+          <li>Obtener el token de autenticación.</li>
+          <li>Crear la petición HTTP.</li>
+          <li>Añadir las cabeceras necesarias.</li>
+          <li>Enviar la petición.</li>
+          <li>Procesar la respuesta.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Parámetros</h2>
+        <dl>
+          <dt><code>id</code></dt>
+          <dd>Identificador único de la tarea.</dd>
+
+          <dt><code>title</code></dt>
+          <dd>Título o nombre descriptivo de la tarea.</dd>
+
+          <dt><code>completed</code></dt>
+          <dd>
+            Valor booleano que indica si la tarea está completada
+            (<code>true</code>) o pendiente (<code>false</code>).
+          </dd>
+
+          <dt><code>createdAt</code></dt>
+          <dd>Fecha y hora en que se creó la tarea.</dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Ejemplo de estructura de datos</h2>
+        <ul>
+          <li>
+            Task
+            <ul>
+              <li>
+                Identificación
+                <ul>
+                  <li><code>id</code></li>
+                </ul>
+              </li>
+              <li>
+                Información
+                <ul>
+                  <li><code>title</code></li>
+                  <li><code>completed</code></li>
+                </ul>
+              </li>
+              <li>
+                Fecha
+                <ul>
+                  <li><code>createdAt</code></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Task API. Documentación ficticia con fines educativos.</p>
+    </footer>
+  </body>
+</html>

@@ -1,3 +1,6 @@
+Ejercicio1
 Explica qué ventaja tiene utilizar:
 "<header>" en lugar de "<div class="header">"
 Respuesta:<header> tiene significado propio, mientras que <div class="header"> solo es un contenedor genérico al que tú le has puesto un nombre "header".
+
+Ejercicio

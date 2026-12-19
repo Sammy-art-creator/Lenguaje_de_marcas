@@ -10,7 +10,7 @@
       <h1>Valencia: guía turística</h1>
       <p>
         Valencia es una ciudad mediterránea que combina historia, arquitectura
-        moderna, playas y una gastronomía única. En esta guía descubrirás tres
+        moderna, playas y una gastronomía única. En esta guía descubrirás cuatro
         lugares imprescindibles, podrás escuchar el ambiente de la ciudad y ver
         un vídeo para empezar a preparar tu viaje.
       </p>
@@ -29,19 +29,19 @@
     </header>
 
     <main>
-      <section>
+      <section id="lugares">
+        <h2>Lugares imprescindibles</h2>
         <article>
-          <h2>Las Torres de Serranos y el centro histórico</h2>
+          <h3>Las Torres de Serranos y el centro histórico</h3>
           <figure>
             <img
               src="media/ciudad.jpg"
-              alt="Calle estrecha del casco antiguo"
+              alt="Las Torres de Serranos al atardecer"
               width="640"
               height="480"
             />
             <figcaption>
-              Las Torres de Serranos al atardecer, puerta medieval del casco
-              antiguo
+              Puerta medieval del casco antiguo de Valencia.
             </figcaption>
           </figure>
           <p>
@@ -53,11 +53,11 @@
         </article>
 
         <article>
-          <h2>La Ciudad de las Artes y las Ciencias</h2>
+          <h3>La Ciudad de las Artes y las Ciencias</h3>
           <figure>
             <img
               src="media/monumento.jpg"
-              alt="La Ciudad de las Artes y las Ciencias al anochecer."
+              alt="La Ciudad de las Artes y las Ciencias al anochecer"
               width="640"
               height="480"
             />
@@ -73,11 +73,11 @@
         </article>
 
         <article>
-          <h2>Un paseo arbolado</h2>
+          <h3>Un paseo arbolado</h3>
           <figure>
             <img
               src="media/paseo.jpg"
-              alt="Amplio paseo peatonal bordeado de árboles frondosos."
+              alt="Amplio paseo peatonal bordeado de árboles frondosos"
               width="640"
               height="480"
             />
@@ -93,11 +93,11 @@
         </article>
 
         <article>
-          <h2>La playa y su paseo marítimo</h2>
+          <h3>La playa y su paseo marítimo</h3>
           <figure>
             <img
               src="media/playa.jpg"
-              alt="Paseo marítimo con palmeras y farolas."
+              alt="Paseo marítimo con palmeras y farolas"
               width="640"
               height="480"
             />
@@ -113,37 +113,31 @@
         </article>
       </section>
 
-      <section>
+      <section id="sonora">
         <h2>Experiencia sonora</h2>
         <p>
           Cierra los ojos y escucha el ambiente de la ciudad: el murmullo de las
           calles.
         </p>
         <audio controls>
-          <source
-            src="media/audio.mp3"
-            type="audio/mpeg"
-            alt="Audio ambiente de Valencia"
-          />
+          <source src="media/audio.mp3" type="audio/mpeg" />
+          Tu navegador no admite la reproducción de audio.
         </audio>
       </section>
 
-      <section>
+      <section id="video">
         <h2>Vídeo</h2>
         <p>
           Mira este vídeo para conocer mejor los rincones más especiales de la
           ciudad y empezar a planificar tu visita.
         </p>
         <video controls width="640" poster="media/portada.jpg">
-          <source
-            src="media/video.mp4"
-            type="video/mp4"
-            alt="Vídeo de las calles de Valencia"
-          />
+          <source src="media/video.mp4" type="video/mp4" />
+          Tu navegador no admite la reproducción de vídeo.
         </video>
       </section>
 
-      <section>
+      <section id="informacion">
         <h2>Información adicional</h2>
         <p>
           Si quieres más información práctica para tu viaje, consulta la
@@ -151,7 +145,6 @@
             href="https://www.visitvalencia.com/"
             target="_blank"
             rel="noopener noreferrer"
-            alt="Web oficial de turismo de Valencia"
             >web oficial de turismo de Valencia</a
           >.
         </p>
